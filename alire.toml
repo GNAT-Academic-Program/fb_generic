@@ -11,8 +11,8 @@ dc_generic = "*"
 
 [[pins]]
 machine_types = { url = "https://github.com/GNAT-Academic-Program/machine_types.git", branch = "main" }
-bitmap = { path = "../bitmap" }
-dc_generic = { path = "../dc_generic" }
+bitmap = { url = "https://github.com/GNAT-Academic-Program/bitmap.git", branch = "main" }
+dc_generic = { url = "https://github.com/GNAT-Academic-Program/dc_generic.git", branch = "main" }
 
 [build-switches]
 "*".runtime_checks = "none"
